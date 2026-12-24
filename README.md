@@ -46,6 +46,8 @@ agenda.exe
 
 ## Persistenta datelor
 
+> **Nota:** contactele din `contacte.txt` si `contacte_export.csv` sunt fictive si servesc doar ca exemplu.
+
 Datele sunt salvate in `contacte.txt`, in acelasi director cu executabilul. Exportul CSV este scris in `contacte_export.csv`.
 
 Ordinea campurilor din `contacte.txt` este: `Nume` → `Prenume` → `Adresa` → `Judet` → `Oras` → `Tara` → `Telefon` → `Email` → `Timestamp (Unix)`.
